@@ -1,3 +1,4 @@
+ 1 file changed, 5 insertions(+), 6 deletions(-)
 /* Case-study layout. Shared colours, fonts and type sizes come from style.css. */
 .case-study { --case-warning:#803b32; --case-warning-bg:#f8eeea; }
 .case-study :is(button,select,input) { font:inherit; }
@@ -95,8 +96,8 @@
 }
 .case-study h1 {
   margin: 18px 0 22px;
-  font-size: clamp(3rem, 6vw, 5.25rem);
-  line-height: 0.98;
+  font-size: var(--type-h1);
+  line-height: var(--type-h1-line);
 }
 .case-study h2 {
   max-width: 18ch;
@@ -202,10 +203,9 @@
 @media (max-width: 760px) {
   .case-study .wrap { padding-inline: 20px; }
   .case-study .case-hero { padding: 32px 20px 30px; }
-  .case-study .case-hero h1 { font-size: clamp(2.8rem, 12vw, 4rem); }
-  .case-study .project-snapshot { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 30px; }
-  .case-study .project-snapshot > div:nth-child(n) { padding: 14px 12px 14px 0; }
-  .case-study .project-snapshot > div:nth-child(2n) { padding-left: 12px; }
+  .case-study h2 { font-size: clamp(2rem, 10vw, 2.8rem); }
+  .case-study .project-snapshot { grid-template-columns: 1fr; margin-top: 30px; }
+  .case-study .project-snapshot > div:nth-child(n) { padding: 14px 0; }
   .case-study .chapters { justify-content: flex-start; }
   .case-study .chapters a { padding-inline: 14px; }
   .case-study .section { padding-block: 72px; }
