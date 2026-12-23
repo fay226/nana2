@@ -120,7 +120,7 @@
 .case-study .case-hero-copy { max-width: 760px; margin-inline: auto; }
 .case-study .case-hero .eyebrow {
   margin: 1em 0;
-  color: var(--muted);
+  color: inherit;
   font-size: var(--type-small);
   letter-spacing: 0.12em;
   line-height: var(--type-small-line);
@@ -257,7 +257,7 @@
 .case-study p { line-height: 1.65; }
 .case-study .case-hero {
   max-width: 1150px;
-  padding: 48px 35px 44px;
+  padding: 0 35px 44px;
   text-align: center;
 }
 .case-study .case-hero-copy { max-width: 760px; margin-inline: auto; }
