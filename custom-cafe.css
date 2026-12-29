@@ -260,7 +260,7 @@
   padding: 0 35px 44px;
   text-align: center;
 }
-.case-study .case-hero-copy { margin-top: 0; }
+.case-study .case-hero-copy { margin-top: 0; padding-top: 85px; }
 .case-study .case-hero-copy { max-width: 760px; margin-inline: auto; }
 .case-study .case-hero .eyebrow {
   margin: 1em 0;
