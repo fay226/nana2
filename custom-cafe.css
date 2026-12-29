@@ -764,7 +764,6 @@
 
 .case-study .case-hero-copy {
   margin-top: 0;
-  padding-top: 85px;
 }
 
 .case-study .case-hero-copy {
@@ -966,4 +965,66 @@
   max-width: none;
   margin-inline: auto;
   text-align: center;
+}
+
+/* Match the Chloris Lux hero system at desktop and mobile widths. */
+.case-study .case-hero {
+  width: 100%;
+  max-width: none;
+  padding: 0 0 44px;
+}
+
+.case-study .case-hero-copy {
+  max-width: 900px;
+}
+
+.case-study .project-snapshot {
+  box-sizing: border-box;
+  width: min(1150px, 100%);
+  max-width: 1150px;
+  margin: 0 auto;
+  padding-inline: 35px;
+}
+
+.case-study .project-snapshot dt {
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.case-study .project-snapshot dd {
+  font-size: 0.84rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 960px) {
+  .case-study .project-snapshot {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-study .project-snapshot > div:nth-child(odd) {
+    padding-left: 0;
+  }
+
+  .case-study .project-snapshot > div:nth-child(even) {
+    padding-left: 24px;
+  }
+}
+
+@media (max-width: 760px) {
+  .case-study .case-hero {
+    padding: 0 0 32px;
+  }
+
+  .case-study .project-snapshot {
+    grid-template-columns: 1fr;
+    margin-top: 42px;
+    padding-inline: 6%;
+  }
+
+  .case-study .project-snapshot > div:nth-child(n) {
+    padding: 14px 0;
+  }
 }
