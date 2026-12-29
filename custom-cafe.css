@@ -646,6 +646,12 @@
   max-width: 22ch;
 }
 
+.case-study #story h2 {
+  font-size: var(--type-h1);
+  line-height: var(--type-h1-line);
+  letter-spacing: -0.02em;
+}
+
 .case-study .split {
   gap: 64px;
 }
