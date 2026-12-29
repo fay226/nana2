@@ -388,3 +388,10 @@
   }
   .case-study .specimen { padding: 16px; }
 }
+/* Keep the hero eyebrow centered even when the shared paragraph width is constrained. */
+.case-study .case-hero .eyebrow {
+  width: 100%;
+  max-width: none;
+  margin-inline: auto;
+  text-align: center;
+}
